@@ -24,6 +24,9 @@ https://www.resume-now.com/
 <img width="500" alt="Screen Shot 2020-12-03 at 6 30 06 PM" src="https://user-images.githubusercontent.com/44790175/101101100-d1220900-3595-11eb-9f40-ec6a86a44efa.png">
 
 
+### Color theme
+https://ethanschoonover.com/solarized/
+
 
 
 
